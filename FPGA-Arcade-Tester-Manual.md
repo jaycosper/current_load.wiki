@@ -2,7 +2,9 @@
 Copyright 2023, Fred Cawthorne
 ***
 Initial Draft 7/19/20 1.0 BETA software
+
 Updated to support new version hardware: 10/11/22
+
 Added comments about Z80 2/12/23
 ***
 # Disclaimer
